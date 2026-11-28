@@ -17,6 +17,16 @@ node_modules
 npm-debug.log*
 *.log
 
+# Остановленные учебные лендинги и CycleTracker не входят в образ сайта.
+lendings/hko
+lendings/lawyer
+lendings/medicicne
+lendings/nutricion
+lendings/shtukaturka
+lendings/stoma-demo
+lendings/womancalend
+menstr
+
 # Внутренние файлы проекта
 deploy/certbot
 README.md
@@ -36,3 +46,4 @@ Thumbs.db
 .idea
 .vscode
 *.swp
+
