@@ -526,6 +526,7 @@ ul { padding: 0; list-style: none; }
   font-weight: 800;
   letter-spacing: -0.035em;
   max-width: 15ch;
+  color: #fff;
 }
 
 /* Анимация: слово за словом (класс ставит JS) */
@@ -1461,13 +1462,14 @@ ul { padding: 0; list-style: none; }
 
 /* Заголовок hero: градиент с бегущим блеском (только при поддержке) */
 @supports ((-webkit-background-clip: text) or (background-clip: text)) {
-  .hero__title {
+  .hero__title .word {
     background: linear-gradient(100deg,
-      #eafff7 0%,
-      var(--accent-light) 22%,
-      #ffffff 42%,
-      var(--accent) 62%,
-      #eafff7 82%);
+      #ffffff 0%,
+      #f4fff0 25%,
+      #c8f5a6 43%,
+      #ffffff 60%,
+      #f4fff0 80%,
+      #ffffff 100%);
     background-size: 220% auto;
     -webkit-background-clip: text;
     background-clip: text;
