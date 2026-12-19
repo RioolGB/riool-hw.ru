@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<meta name="theme-color" content="#101b19">
+<meta name="robots" content="noindex, nofollow">
+<title>RIOOL – Engineering Automation</title>
+<style>
+:root { color-scheme: dark; font-family: Arial, Helvetica, sans-serif; background: #101b19; color: #eef7f1; --mint: #8ce2b2; --muted: #9fb6ad; --panel: #1e352e; --edge: #38564a; }
+* { box-sizing: border-box; }
+html, body { margin: 0; min-height: 100%; background: #101b19; }
+body { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+header { display: flex; align-items: center; justify-content: space-between; gap: .75rem; padding: 1rem clamp(1rem, 3vw, 2.5rem); border-bottom: 1px solid var(--edge); }
+.brand { display: flex; align-items: baseline; flex-wrap: wrap; gap: .65rem; min-width: 0; }
+.brand strong { color: var(--mint); font-weight: 800; font-size: 1.18rem; letter-spacing: .035em; }
+.brand span { color: var(--muted); font-size: .88rem; }
+.screen { display: grid; grid-template: minmax(0, 1fr) / minmax(0, 1fr); flex: 1; align-items: center; justify-items: center; min-height: 0; padding: clamp(.5rem, 1.5vw, 1.25rem); overflow: hidden; }
+.slide { display: flex; align-items: center; justify-content: center; margin: 0; width: min(100%, 1920px); height: 100%; min-height: 0; }
+.slide[hidden] { display: none; }
+.slide img { display: block; width: auto; height: auto; max-width: 100%; max-height: 100%; aspect-ratio: 16 / 9; object-fit: contain; border: 1px solid var(--edge); border-radius: 6px; }
+.controls { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: .6rem 1.25rem; padding: .8rem 1rem max(.8rem, env(safe-area-inset-bottom)); border-top: 1px solid var(--edge); }
+button { display: inline-flex; align-items: center; justify-content: center; gap: .4rem; background: var(--panel); color: #eef7f1; border: 1px solid var(--edge); border-radius: 8px; padding: .65rem .95rem; min-height: 42px; font: inherit; cursor: pointer; }
+button:hover:not(:disabled) { color: var(--mint); border-color: var(--mint); }
+button:focus-visible { outline: 2px solid var(--mint); outline-offset: 3px; }
+button[hidden] { display: none; }
+button:disabled { opacity: .4; cursor: default; }
+button svg { width: 18px; height: 18px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
+.position { display: flex; flex-direction: column; align-items: center; gap: 3px; }
+#counter { color: #c8e8d6; font-variant-numeric: tabular-nums; font-size: .82rem; white-space: nowrap; }
+.dots { display: flex; align-items: center; justify-content: center; gap: .18rem; }
+.dot { position: relative; min-height: 22px; width: 22px; padding: 0; border: 0; border-radius: 50%; background: none; }
+.dot::before { content: ''; width: 7px; height: 7px; border-radius: 50%; background: #638077; }
+.dot[aria-current="true"]::before { width: 10px; height: 10px; background: var(--mint); }
+.dot:hover::before { background: var(--mint); }
+@media (max-width: 480px) { header { padding: .7rem .8rem; } .brand { gap: .25rem .5rem; } .brand span { font-size: .75rem; } button { padding: .55rem .65rem; } .controls { gap: .5rem .65rem; } .slide img { max-height: 100%; } }
+@media (max-height: 450px) and (orientation: landscape) { header { padding: .25rem .75rem; } button { padding: .25rem .65rem; min-height: 32px; } .controls { padding: .2rem .75rem; } .slide img { max-height: 100%; } .screen { padding: .2rem; } }
+:fullscreen { background: #101b19; }
+</style>
+<noscript><style>body{height:auto;min-height:100vh}.slide[hidden]{display:flex}.slide{height:auto}.screen{display:flex;flex-direction:column;gap:1rem;overflow:visible}.slide img{max-height:none}.controls,#fullscreen{display:none}</style></noscript>
+</head>
+<body>
+<header><div class="brand"><strong>RIOOL</strong><span>Engineering Automation</span></div><button id="fullscreen" type="button" aria-label="Enter full screen" title="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/></svg></button></header>
+<main class="screen" id="screen" aria-label="RIOOL presentation"><figure class="slide" id="slide-1" aria-label="Slide 1: Software built around your needs"><img src="engineering-automation-en/slide-01.png" alt="AUTOMATION FOR REAL-WORLD TASKS Software should fit the way you work. Built around your needs. We build tools that simplify documentation, recordkeeping, and repetitive tasks. Riool SpecManager: a working example RIOOL / BUSINESS SOFTWARE 1/6" width="1920" height="1080" draggable="false" fetchpriority="high"></figure>
+<figure class="slide" id="slide-2" hidden aria-label="Slide 2: The customer’s challenge"><img src="engineering-automation-en/slide-02.png" alt="THE CUSTOMER&#x27;S CHALLENGE Manual work quietly consumes valuable time 01 02 03 Scattered data Repeated data entry Time-consuming checks Spreadsheets, specifications, Staff manually copy items Versions, quantities, emails, and files. between documents. and supplier requests. Automation reduces repetitive work while keeping your team in control. RIOOL / BUSINESS SOFTWARE 2/6" width="1920" height="1080" draggable="false" loading="lazy"></figure>
+<figure class="slide" id="slide-3" hidden aria-label="Slide 3: Our approach"><img src="engineering-automation-en/slide-03.png" alt="OUR APPROACH From scattered files to a structured workflow 01 02 03 Source data Unified structure Usable output Specifications, Items, projects, Supplier requests, XLSX spreadsheets and technical attributes document exports Example SpecManager workflow. The steps and level of automation depend on the task. RIOOL / BUSINESS SOFTWARE 3/6" width="1920" height="1080" draggable="false" loading="lazy"></figure>
+<figure class="slide" id="slide-4" hidden aria-label="Slide 4: SpecManager in action"><img src="engineering-automation-en/slide-04.png" alt="A WORKING SOFTWARE DEMO SpecManager in action Desktop software for managing projects, specifications, and suppliers. Key features Projects and line items Working specifications Supplier requests XLSX import Working demo with sample data. Original Russian-language interface. RIOOL / BUSINESS SOFTWARE 4/6" width="1920" height="1080" draggable="false" loading="lazy"></figure>
+<figure class="slide" id="slide-5" hidden aria-label="Slide 5: Beyond SpecManager"><img src="engineering-automation-en/slide-05.png" alt="BEYOND SPECMANAGER We develop software for more than specifications Documentation Tracking and control Workflow tools Forms, templates, Equipment, tasks, Interfaces tailored to registers, and reports. changes, and statuses. your team&#x27;s processes. We start with a specific task and avoid deploying a large system before it&#x27;s needed. RIOOL / BUSINESS SOFTWARE 5/6" width="1920" height="1080" draggable="false" loading="lazy"></figure>
+<figure class="slide" id="slide-6" hidden aria-label="Slide 6: Let’s start with one of your tasks"><img src="engineering-automation-en/slide-06.png" alt="FROM FIRST DISCUSSION TO DEVELOPMENT Let&#x27;s start with one of your tasks Show us a process where your team spends time on repetitive work. We&#x27;ll propose a suitable tool and scope for the first stage. 01 02 03 Short brief Agree on requirements Timeline and cost Let&#x27;s discuss your task riool-hw.ru riool@riool.ru RIOOL / BUSINESS SOFTWARE 6/6" width="1920" height="1080" draggable="false" loading="lazy"></figure></main>
+<footer class="controls" aria-label="Presentation navigation">
+<button id="previous" type="button" aria-label="Previous slide" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>Previous</button>
+<div class="position"><span id="counter" role="status" aria-live="polite">Slide 1 of 6</span><div class="dots" aria-label="Choose slide"><button class="dot" type="button" data-slide="1" aria-label="Go to slide 1: Software built around your needs" aria-current="true"></button><button class="dot" type="button" data-slide="2" aria-label="Go to slide 2: The customer’s challenge"></button><button class="dot" type="button" data-slide="3" aria-label="Go to slide 3: Our approach"></button><button class="dot" type="button" data-slide="4" aria-label="Go to slide 4: SpecManager in action"></button><button class="dot" type="button" data-slide="5" aria-label="Go to slide 5: Beyond SpecManager"></button><button class="dot" type="button" data-slide="6" aria-label="Go to slide 6: Let’s start with one of your tasks"></button></div></div>
+<button id="next" type="button" aria-label="Next slide">Next<svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+</footer>
+<script>
+'use strict';
+const slides = Array.from(document.querySelectorAll('.slide'));
+const dots = Array.from(document.querySelectorAll('.dot'));
+const previous = document.getElementById('previous');
+const next = document.getElementById('next');
+const counter = document.getElementById('counter');
+const fs = document.getElementById('fullscreen');
+const screen = document.getElementById('screen');
+let index = 0;
+function show(n, updateHash) {
+ index = Math.max(0, Math.min(slides.length - 1, n));
+ slides.forEach((s,i)=>s.hidden = i!==index);
+ dots.forEach((d,i)=>{ if(i===index) d.setAttribute('aria-current','true'); else d.removeAttribute('aria-current'); });
+ counter.textContent = `Slide ${index+1} of ${slides.length}`;
+ previous.disabled = index===0; next.disabled = index===slides.length-1;
+ if(updateHash) history.replaceState(null,'',`#slide-${index+1}`);
+ if(index+1<slides.length) { const image=slides[index+1].querySelector('img'); image.loading='eager'; }
+}
+function fromHash() { const match=location.hash.match(/^#slide-([1-6])$/); show(match?Number(match[1])-1:0,false); }
+previous.addEventListener('click',()=>show(index-1,true));
+next.addEventListener('click',()=>show(index+1,true));
+dots.forEach((d,i)=>d.addEventListener('click',()=>show(i,true)));
+window.addEventListener('hashchange',fromHash);
+window.addEventListener('keydown',e=>{
+ if(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey) return;
+ if(e.key==='ArrowRight'||e.key==='PageDown'||(e.key===' '&&e.target.tagName!=='BUTTON')) { e.preventDefault(); show(index+1,true); }
+ else if(e.key==='ArrowLeft'||e.key==='PageUp') { e.preventDefault(); show(index-1,true); }
+ else if(e.key==='Home') { e.preventDefault(); show(0,true); }
+ else if(e.key==='End') { e.preventDefault(); show(slides.length-1,true); }
+});
+let startX=0,startY=0;
+screen.addEventListener('touchstart',e=>{startX=e.changedTouches[0].clientX;startY=e.changedTouches[0].clientY;},{passive:true});
+screen.addEventListener('touchend',e=>{const x=e.changedTouches[0].clientX-startX,y=e.changedTouches[0].clientY-startY;if(Math.abs(x)>55&&Math.abs(x)>Math.abs(y)*1.5)show(index+(x<0?1:-1),true);},{passive:true});
+if(!document.fullscreenEnabled)fs.hidden=true;
+else { fs.addEventListener('click',async()=>{try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen();}catch(e){fs.hidden=true;}}); document.addEventListener('fullscreenchange',()=>{const label=document.fullscreenElement?'Exit full screen':'Enter full screen';fs.setAttribute('aria-label',label);fs.title=label;}); }
+fromHash();
+</script>
+</body>
+</html>
