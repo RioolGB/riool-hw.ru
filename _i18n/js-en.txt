@@ -1,0 +1,45 @@
+000|Close menu
+001|Open menu
+002|Please enter your name
+003|Please enter a valid email address
+004|Tell me a little about your project
+005|This field is required
+006|Name is too short
+007|Add a little more detail (at least 10 characters)
+008|Check the highlighted fields
+009|Sending…
+010|Sending…
+011|Could not send your inquiry. Please email riool@riool.ru
+012|Cannot reach the server. Please email riool@riool.ru
+013|Send
+014|Catalog
+015|file
+016|files
+017|files
+018|The catalog is empty.
+019|Folders
+020|Files
+021|Nothing here yet.
+022|No results for “
+023|Found:
+024|Preparing video…
+025|No playback source
+026|Could not open video:
+027|Transcoding unavailable
+028|Transcoding…
+029|Playback error
+030|Your browser does not support playback
+031|No results found
+032|Show all results (
+033|Could not play the file
+034|Catalog unavailable
+035|videos
+036| in the collection
+037| · sections:
+038|Catalog temporarily unavailable (
+039|Show password
+040|Hide password
+041|Enter your username and password.
+042|Checking…
+043|Incorrect username or password. Access is restricted.
+044|Cannot reach the server. Please try again later.

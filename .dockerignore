@@ -47,3 +47,13 @@ Thumbs.db
 .vscode
 *.swp
 
+
+_i18n/
+preview-server.cjs
+*REVIEW*.md
+*PREVIEW*.md
+*ADAPTATION*.md
+
+# Presentations are hosted by Riool_Presentations.
+/presentations/
+/tools/presentations/

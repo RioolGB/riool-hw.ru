@@ -1,0 +1,6 @@
+ .language-switch{display:inline-flex;align-items:center;gap:2px;border:1px solid rgba(125,240,196,.35);border-radius:999px;padding:3px;flex-shrink:0;font:600 12px/1.2 system-ui,sans-serif}
+.language-switch a{display:block;color:var(--text-muted,#a9c4bb);padding:6px 8px;border-radius:999px;text-decoration:none}
+.language-switch a[aria-current]{background:rgba(52,211,153,.22);color:#eafff5}
+.language-switch a:focus-visible{outline:2px solid #7df0c4;outline-offset:2px}
+.site-header .nav{margin-left:auto}
+@media(max-width:860px){.site-header .language-switch{margin-left:auto}.site-header .header__inner{gap:10px}}

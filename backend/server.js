@@ -385,7 +385,7 @@ app.get('/api/media/tree', async (req, res) => {
 
   try {
     const data = await jellyfin.getTree();
-    res.setHeader('Cache-Control', 'private, max-age=300');
+    res.setHeader('Cache-Control', 'private, no-store');
     return res.json({ ok: true, ...data });
   } catch (err) {
     log('ОШИБКА каталога:', err.message);
@@ -441,13 +441,14 @@ app.post('/api/login', loginRateLimit, async (req, res) => {
 
 // Выход: чистим cookie
 app.post('/api/logout', (req, res) => {
-  res.clearCookie(config.cookieName, { path: '/' });
-  res.clearCookie(config.deviceCookieName, { path: '/' });
+  res.clearCookie(config.cookieName, { path: '/', httpOnly: true, secure: true, sameSite: 'lax' });
+  res.clearCookie(config.deviceCookieName, { path: '/', httpOnly: true, secure: true, sameSite: 'lax' });
   return res.json({ ok: true });
 });
 
 // Текущий статус сессии (для фронтенда)
 app.get('/api/session', async (req, res) => {
+  res.setHeader('Cache-Control', 'private, no-store');
   const token = sessionToken(req);
   if (!token || !(await isSessionValid(token, sessionDeviceId(req)))) {
     return res.status(401).json({ ok: false });

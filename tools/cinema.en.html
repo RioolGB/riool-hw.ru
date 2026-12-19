@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a3d2e">
+  <title>My Cinema — Riool Tools</title>
+  <meta name="description" content="Riool&#x27;s personal online cinema: a home movie collection available on any device.">
+  <meta name="robots" content="index, follow">
+
+
+  <!-- ============ Icons (как на основном сайте riool-hw.ru) ============ -->
+  <link rel="icon" href="images/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="icon" href="images/favicon-32.png?v=2" sizes="32x32" type="image/png">
+  <link rel="icon" href="images/favicon-512.png?v=2" sizes="512x512" type="image/png">
+  <link rel="apple-touch-icon" href="images/favicon-180.png?v=2">
+  <link rel="manifest" href="site.en.webmanifest?v=2">
+
+  <!-- ============ Fonts ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
+
+  <link rel="stylesheet" href="css/tools.css?v=20261220-bilingual">
+  <script>document.documentElement.classList.remove('no-js');</script>
+
+  <link rel="canonical" href="https://tools.riool-hw.ru/cinema.en.html">
+  <link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/cinema.html">
+  <link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/cinema.en.html">
+  <link rel="alternate" hreflang="x-default" href="https://tools.riool-hw.ru/cinema.html">
+  <link rel="stylesheet" href="css/language.css?v=20261220-bilingual">
+  <script src="js/language.js?v=20261220-bilingual" data-ru-path="cinema.html" data-en-path="cinema.en.html"></script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+
+  <!-- ================= HEADER ================= -->
+  <header class="site-header" id="top">
+    <div class="header__inner">
+      <a class="logo" href="index.en.html" aria-label="Riool Tools — Home">
+        <img class="logo__img" src="images/logo.png" alt="Riool" width="302" height="130">
+        <span class="logo__text">
+          <span class="logo__name">Riool</span>
+          <span class="logo__sub">Tools</span>
+        </span>
+      </a>
+
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.en.html">Tools</a></li>
+          <li><a class="nav__link" href="media.en.html">Cinema</a></li>
+          <li><a class="nav__link" href="https://riool-hw.ru/index.en.html" target="_blank" rel="noopener">About the Developer</a></li>
+        </ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="media.en.html">
+          <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+          Watch
+        </a>
+      </nav><div class="language-switch" role="group" aria-label="Language"><a lang="ru" hreflang="ru" data-language="ru" href="cinema.html?lang=ru">RU</a><a lang="en" hreflang="en" data-language="en" href="cinema.en.html?lang=en" aria-current="true">EN</a></div>
+
+      <button class="burger" type="button" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav">
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+        <span class="burger__line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ================= CINEMA HERO ================= -->
+    <section class="cinema-hero">
+      <div class="container cinema-hero__inner">
+        <div>
+          <p class="eyebrow reveal">Personal Collection</p>
+          <h1 class="cinema-hero__title reveal" style="--reveal-delay:80ms">My Cinema</h1>
+          <p class="cinema-hero__lead reveal" style="--reveal-delay:160ms">
+            A personal online cinema running on a home server. Movies are stored on my drive and served directly to the browser, with folder navigation, search, and resume playback.
+          </p>
+          <div class="cinema-hero__actions reveal" style="--reveal-delay:240ms">
+            <a class="btn btn--primary btn--lg" href="media.en.html">
+              <svg class="btn__icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m10 9 5 3-5 3V9Z" fill="currentColor"/><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>
+              Open Catalog
+            </a>
+            <a class="btn btn--ghost btn--lg" href="index.en.html">All Tools</a>
+          </div>
+        </div>
+
+        <div class="cinema-poster cinema-poster--video reveal" style="--reveal-delay:160ms" aria-hidden="true">
+          <video class="cinema-poster__video" autoplay muted loop playsinline preload="auto"
+                 tabindex="-1">
+            <source src="media/cinema_cart.mp4" type="video/mp4">
+          </video>
+          <div class="cinema-poster__label">
+            <strong>Riool Cinema</strong>
+            <span>home movie collection</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= ВОЗМОЖНОСТИ ================= -->
+    <section class="features">
+      <div class="container">
+        <div class="features__grid">
+          <article class="feature reveal">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/></svg>
+            </div>
+            <h3>Folders Like on Your Drive</h3>
+            <p>Movies and series are organized in real folders with seasons and collections, plus title search.</p>
+          </article>
+
+          <article class="feature reveal" style="--reveal-delay:80ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M5 8l7-5 7 5M5 16l7 5 7-5"/></svg>
+            </div>
+            <h3>Watch on Any Device</h3>
+            <p>All you need is a browser. Start on a computer and resume on your phone.</p>
+          </article>
+
+          <article class="feature reveal" style="--reveal-delay:160ms">
+            <div class="feature__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 4v5c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V7l7-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+            </div>
+            <h3>Private and Cloud-Free</h3>
+            <p>Files are not uploaded to third-party services. Everything runs on the home server under your control.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="site-footer">
+    <div class="footer__inner">
+      <p class="footer__copy">© <span data-year>2026</span> Veniamin Semerikov (Riool). All rights reserved.</p>
+      <ul class="footer__contacts">
+        <li><a href="index.en.html">Tools</a></li>
+        <li><a href="https://riool-hw.ru/index.en.html" target="_blank" rel="noopener">riool-hw.ru</a></li>
+        <li><a href="https://t.me/Za_ordy" target="_blank" rel="noopener noreferrer">@Za_ordy</a></li>
+      </ul>
+      <a class="footer__to-top" href="#top" aria-label="Back to top">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 19V5M6 11l6-6 6 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+    </div>
+  </footer>
+
+  <script src="js/tools.en.js?v=20261220-bilingual" defer></script>
+</body>
+</html>

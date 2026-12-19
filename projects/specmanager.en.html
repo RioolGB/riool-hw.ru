@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0a3d2e">
+  <title>SpecManager — Specifications and Supplier Requests | Riool</title>
+  <meta name="description" content="SpecManager for Windows: projects, equipment and material specifications, XLSX import and export, and supplier requests.">
+  <meta name="robots" content="index, follow">
+
+  <link rel="icon" href="../images/favicon-32.png?v=2" sizes="32x32" type="image/png">
+  <link rel="stylesheet" href="../css/styles.css?v=20261220-bilingual">
+  <style>
+    .specmanager-intro{max-width:850px;margin:-20px auto 54px;color:var(--text-muted);font-size:clamp(17px,2vw,20px);line-height:1.7}
+    .specmanager-intro strong{color:var(--text)}
+    .specmanager-actions{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin:0 auto 56px}
+    .specmanager-points{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:0 0 64px}
+    .specmanager-point{padding:24px;border:1px solid var(--border);border-radius:var(--radius);background:rgba(255,255,255,.035)}
+    .specmanager-point h2{margin:0 0 10px;font-size:20px}.specmanager-point p,.specmanager-point li{color:var(--text-muted);line-height:1.65}
+    .specmanager-point ul{padding-left:20px;margin:0}.specmanager-point p{margin:0}
+    .specmanager-flow{margin:0 0 66px;padding:24px;border:1px solid var(--border);border-radius:var(--radius);background:rgba(255,255,255,.025);color:var(--text-muted);font-size:17px;line-height:1.7}
+    .specmanager-gallery-caption{margin:0 0 12px;color:var(--text-muted);font-size:14px}
+    @media(max-width:700px){.specmanager-points{grid-template-columns:1fr}.specmanager-actions{align-items:stretch;flex-direction:column}.specmanager-actions .btn{width:100%;text-align:center}}
+  </style>
+  <script>document.documentElement.classList.remove('no-js');</script>
+
+  <link rel="canonical" href="https://riool-hw.ru/projects/specmanager.en.html">
+  <link rel="alternate" hreflang="ru" href="https://riool-hw.ru/projects/specmanager.html">
+  <link rel="alternate" hreflang="en" href="https://riool-hw.ru/projects/specmanager.en.html">
+  <link rel="alternate" hreflang="x-default" href="https://riool-hw.ru/projects/specmanager.html">
+  <link rel="stylesheet" href="../css/language.css?v=20261220-bilingual">
+  <script src="../js/language.js?v=20261220-bilingual" data-ru-path="specmanager.html" data-en-path="specmanager.en.html"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header is-stuck" id="top">
+    <div class="container header__inner">
+      <a class="logo" href="../index.en.html" aria-label="Riool — Home"><img class="logo__img" src="../images/logo.png" alt="Riool" width="302" height="130"></a>
+      <nav class="nav" id="primary-nav" aria-label="Main navigation">
+        <ul class="nav__list"><li><a class="nav__link" href="../index.en.html#about">About</a></li><li><a class="nav__link is-active" href="../portfolio.en.html">Portfolio</a></li><li><a class="nav__link" href="https://tools.riool-hw.ru/index.en.html" target="_blank" rel="noopener">Resources</a></li><li><a class="nav__link" href="../index.en.html#contacts">Contact</a></li></ul>
+        <a class="btn btn--primary btn--sm nav__cta" href="../index.en.html#contacts">Get in Touch</a>
+      </nav><div class="language-switch" role="group" aria-label="Language"><a lang="ru" hreflang="ru" data-language="ru" href="specmanager.html?lang=ru">RU</a><a lang="en" hreflang="en" data-language="en" href="specmanager.en.html?lang=en" aria-current="true">EN</a></div>
+      <button class="burger" type="button" id="burger" aria-label="Open menu" aria-expanded="false" aria-controls="primary-nav"><span class="burger__line"></span><span class="burger__line"></span><span class="burger__line"></span></button>
+    </div>
+  </header>
+  <main id="main">
+    <section class="project-detail">
+      <div class="container">
+        <p class="project-detail__eyebrow">Windows Desktop App</p>
+        <h1 class="project-detail__title">SpecManager</h1>
+        <p class="specmanager-intro"><strong>A workspace for designers, engineers, and installation teams.</strong> The app brings projects, equipment and material specifications, and supplier requests together in one local database.</p>
+        <div class="specmanager-actions">
+          <a class="btn btn--primary btn--lg" href="https://github.com/RioolGB/riool-hw.ru/releases/download/specmanager-v0.2.7/Riool_SpecManager_Setup_0.2.9.exe">Download SpecManager 0.2.7</a>
+          <a class="btn btn--outline btn--lg" href="https://tools.riool-hw.ru/specmanager.en.html">Features and Download</a>
+        </div>
+        <div class="specmanager-points" aria-label="App Features">
+          <article class="specmanager-point"><h2>Projects and Specifications</h2><p>Create project records and manage items with specifications, models, manufacturers, units, and quantities. Group rows by section, search them, and edit them.</p></article>
+          <article class="specmanager-point"><h2>Supplier Requests</h2><p>Select the items you need and create separate supplier requests. Enter prices manually when needed; the app does not invent costs missing from the source data.</p></article>
+          <article class="specmanager-point"><h2>XLSX Import and Export</h2><p>Upload a spreadsheet, preview it, map columns, and review rows before saving. Export specifications and requests to Excel.</p></article>
+          <article class="specmanager-point"><h2>PDF Import</h2><p>For text-based PDFs, the app finds specification tables and lets you review the extracted data. Scans use local OCR, and recognized fields need proofreading. Text specifications from the projects tested were processed successfully, but results may vary with other PDFs.</p></article>
+          <article class="specmanager-point"><h2>Local Database</h2><p>Projects and requests are stored in SQLite on the user's computer. A new installation starts with an empty database, and updates preserve existing data.</p></article>
+          <article class="specmanager-point"><h2>Current Version</h2><p>Application version 0.2.7. The installer is for Windows x64. Once downloaded, the app can run offline.</p></article>
+        </div>
+        <h2 class="project-detail__gallery-title">App Interface</h2>
+        <p class="specmanager-gallery-caption">Screenshots of the current version. Select an image to view it at full size.</p>
+        <div class="project-detail__gallery">
+          <a class="project-detail__shot" href="../images/portfolio/projects/specmanager/01_overview_Riool_v2.png" target="_blank" rel="noopener" aria-label="Open screenshot: main screen"><img src="../images/portfolio/projects/specmanager/01_overview_Riool_v2.png" alt="SpecManager — main screen" loading="lazy" decoding="async"></a>
+          <a class="project-detail__shot" href="../images/portfolio/projects/specmanager/02_projects_Riool_v2.png" target="_blank" rel="noopener" aria-label="Open screenshot: projects"><img src="../images/portfolio/projects/specmanager/02_projects_Riool_v2.png" alt="SpecManager — project list" loading="lazy" decoding="async"></a>
+          <a class="project-detail__shot" href="../images/portfolio/projects/specmanager/03_specification_Riool_v2_HQ.png" target="_blank" rel="noopener" aria-label="Open screenshot: specification"><img src="../images/portfolio/projects/specmanager/03_specification_Riool_v2_HQ.png" alt="SpecManager — working specification" loading="lazy" decoding="async"></a>
+          <a class="project-detail__shot" href="../images/portfolio/projects/specmanager/04_purchase_requests_Riool_v2_HQ.png" target="_blank" rel="noopener" aria-label="Open screenshot: supplier requests"><img src="../images/portfolio/projects/specmanager/04_purchase_requests_Riool_v2_HQ.png" alt="SpecManager — supplier requests" loading="lazy" decoding="async"></a>
+          <a class="project-detail__shot" href="../images/portfolio/projects/specmanager/05_xlsx_import_Riool_v2_HQ_enlarged.png" target="_blank" rel="noopener" aria-label="Open screenshot: Excel import"><img src="../images/portfolio/projects/specmanager/05_xlsx_import_Riool_v2_HQ_enlarged.png" alt="SpecManager — XLSX import preview" loading="lazy" decoding="async"></a>
+        </div>
+        <div class="specmanager-actions" style="margin-top:44px;margin-bottom:0">
+          <a class="btn btn--primary btn--lg" href="https://github.com/RioolGB/riool-hw.ru/releases/download/specmanager-v0.2.7/Riool_SpecManager_Setup_0.2.9.exe">Download SpecManager 0.2.7</a>
+        </div>
+        <nav class="project-detail__actions" aria-label="Project navigation">
+          <a class="btn btn--ghost" href="../portfolio.en.html">← Back to Work</a>
+          <a class="btn btn--outline" href="../index.en.html">Home</a>
+          <a class="btn btn--primary" href="../index.en.html#contacts">Contact</a>
+        </nav>
+      </div>
+    </section>
+  <p style="text-align:center;padding:1rem;color:inherit">Project screenshots show the original Russian-language interface.</p></main>
+  <footer class="site-footer"><div class="container footer__inner"><p class="footer__copy">© 2026 Veniamin Semerikov (Riool).</p><ul class="footer__contacts"><li><a href="tel:+79262541996">+7 (926) 254-19-96</a></li><li><a href="mailto:riool@riool.ru">riool@riool.ru</a></li><li><a href="https://t.me/Za_ordy" target="_blank" rel="noopener noreferrer">@Za_ordy</a></li></ul><a class="footer__to-top" href="#top" aria-label="Back to top">↑</a></div></footer>
+  <script src="../js/main.en.js?v=20261220-bilingual" defer></script>
+</body>
+</html>

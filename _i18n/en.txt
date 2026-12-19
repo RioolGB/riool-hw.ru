@@ -1,0 +1,417 @@
+000|Riool — Websites, Apps and Business Automation
+001|Riool builds websites, web services, mobile and Windows apps, chatbots, and automation tools for real business needs.
+002|website development, web apps, mobile apps, Windows software, chatbots, business automation
+003|Veniamin Semerikov (Riool)
+004|Riool — Web Development
+005|I build websites, apps, and software that reduce routine work and simplify business processes.
+006|Riool — Web Developer Building Digital Tools for Businesses
+007|Veniamin Semerikov
+008|Website and App Developer
+009|Developer of websites, apps, software, and business automation tools.
+010|Landing Pages
+011|Chatbots
+012|Web Calculators
+013|Web Apps
+014|Business Process Automation
+015|Skip to main content
+016|Riool — Home
+017|Main navigation
+018|About
+019|Portfolio
+020|Resources
+021|Contact
+022|Get in Touch
+023|Open menu
+024|I build websites, apps, and software that solve real problems
+025|From a website that brings in leads to a complete business automation system, I build web services, mobile and Windows apps, chatbots, and tools for day-to-day work. I help replace manual tasks with practical digital tools, reduce busywork, and bring order to workflows. Have something you've been meaning to automate? Let's talk.
+026|Discuss Your Project
+027|View Work
+028|Built Around Your Needs
+029|I look at how the work gets done, along with the requirements
+030|From Idea to Launch
+031|Development, testing, support, and ongoing improvements
+032|Less Busywork
+033|Automation for everyday tasks
+034|Veniamin Semerikov (Riool) — Web Developer
+035|Open to New Projects
+036|Scroll down to About
+037|Portrait of Veniamin Semerikov, Riool web developer
+038|An Engineering Mindset
+039|From Engineering Systems to Digital Business Solutions
+040|I take the time to understand your problem
+041|I'm Veniamin, and I build digital solutions under the Riool name. I started in engineering, configuring, troubleshooting, and automating low-voltage systems. That work taught me that a system needs to be easy to understand, reliable, and useful to the people who use it.
+042|Today I bring that approach to websites, apps, and business software. When staff spend hours copying documents into spreadsheets, requests get lost across messaging apps, or a simple task takes ten steps, I look for a simpler way to get it done.
+043|I start by understanding the problem and the existing workflow, then propose, build, and test a solution against real scenarios. After launch, I stay available for fixes, support, and further development. I use modern development tools, including AI, and check the result for reliability and ease of use.
+044|My team also includes Gerda, a Siberian husky and our chief schedule supervisor. While I develop software, she keeps things in order, reminds me to take breaks, and regularly takes the boss outside for some fresh air.
+045|Have a task that off-the-shelf software doesn't cover? Let's discuss a solution built around your business.
+046|Websites and Web Services
+047|Chatbots and Automation
+048|Mobile Apps
+049|Windows Software
+050|Workflows and Requests
+051|Support and Development
+052|Six Projects That Solve Business Problems
+053|Six different challenges, explored in six projects.
+054|carousel
+055|Featured Projects
+056|Open project: Doctor
+057|Doctor's landing page — project poster
+058|Doctor
+059|A doctor's website with services and an appointment form.
+060|View Project
+061|Open project: Nonprofit
+062|Nonprofit website — project poster
+063|Nonprofit
+064|A landing page introduces a nonprofit course and collects inquiries.
+065|Open project: Nutritionist
+066|Nutritionist website — project poster
+067|Nutritionist
+068|A questionnaire feeds into a spreadsheet, and the client receives a nutrition plan.
+069|Open project: Habits
+070|Habit tracker — project poster
+071|Habits
+072|Daily check-ins, a calendar, streaks, and statistics for 7, 30, and 90 days.
+073|Open project: Plastering
+074|Mechanized plastering website — project poster
+075|Plastering
+076|A mechanized plastering services website with a measurement request form.
+077|Previous project
+078|Select a project
+079|Project: Doctor
+080|Project: Nonprofit
+081|Project: Nutritionist
+082|Project: Habits
+083|Project: Plastering
+084|Next project
+085|Swipe or use the arrow keys
+086|All Work
+087|Let's Discuss Your Project
+088|Tell me what's taking up time in your business. I'll look at your specific needs and suggest how to automate it with minimal disruption to your current processes.
+089|Call: +7 926 254-19-96
+090|Phone
+091|Email: riool@riool.ru
+092|I reply on business days, usually within a few hours.
+093|© 2026 Veniamin Semerikov (Riool). All rights reserved. Copying or using materials without the author's permission is prohibited.
+094|Back to top
+095|Close form
+096|Project Inquiry
+097|Describe your task and I'll review your needs and suggest a solution. I'll get back to you soon.
+098|Leave this field empty
+099|Name
+100|What should I call you?
+101|Message
+102|What needs to be done, and which routine tasks take up your time today?
+103|Send
+104|By clicking Send, you consent to the processing of the information you provide so I can respond to your inquiry.
+105|Thank you! Your inquiry was sent
+106|I'll be in touch soon.
+107|Close
+108|All Work — Veniamin Riool
+109|Six Riool projects: websites for a doctor, a nonprofit, a nutritionist and a plastering service, a habit tracker, and SpecManager.
+110|Six featured Riool projects — project pages and screenshots.
+111|Explore the featured projects for short descriptions and screenshots.
+112|Doctor — project poster
+113|#doctor
+114|#appointments
+115|#services
+116|Nonprofit — project poster
+117|#nonprofit
+118|#course
+119|#inquiries
+120|Nutritionist — project poster
+121|#nutritionist
+122|#landingpage
+123|#questionnaire
+124|Habits — project poster
+125|#habits
+126|#calendar
+127|#statistics
+128|Plastering — project poster
+129|#plastering
+130|#construction
+131|#measurement
+132|Open project: SpecManager
+133|Riool SpecManager application poster
+134|SpecManager
+135|Manage project specifications and supplier requests in one local database.
+136|Desktop Software
+137|#specifications
+138|#procurement
+139|Home
+140|Doctor — Riool Portfolio
+141|A doctor's landing page. A Riool portfolio project.
+142|Riool Portfolio
+143|Project Screens
+144|Open screenshot 1
+146|Open screenshot 2
+148|Open screenshot 3
+150|Open screenshot 4
+152|Open screenshot 5
+154|Open screenshot 6
+156|Open screenshot 7
+158|Project navigation
+159|← Back
+160|Contact
+161|© 2026 Veniamin Semerikov (Riool).
+162|Habits — Riool Portfolio
+163|A habit tracker. A Riool portfolio project.
+169|Nonprofit — Riool Portfolio
+170|A nonprofit website. A Riool portfolio project.
+177|Nutritionist — Riool Portfolio
+178|A nutritionist's website. A Riool portfolio project.
+185|Plastering — Riool Portfolio
+186|A mechanized plastering services website. A Riool portfolio project.
+194|SpecManager — Specifications and Supplier Requests | Riool
+195|SpecManager for Windows: projects, equipment and material specifications, XLSX import and export, and supplier requests.
+196|Windows Desktop App
+197|A workspace for designers, engineers, and installation teams.
+198|The app brings projects, equipment and material specifications, and supplier requests together in one local database.
+199|Download SpecManager 0.2.7
+200|Features and Download
+201|App Features
+202|Projects and Specifications
+203|Create project records and manage items with specifications, models, manufacturers, units, and quantities. Group rows by section, search them, and edit them.
+204|Supplier Requests
+205|Select the items you need and create separate supplier requests. Enter prices manually when needed; the app does not invent costs missing from the source data.
+206|XLSX Import and Export
+207|Upload a spreadsheet, preview it, map columns, and review rows before saving. Export specifications and requests to Excel.
+208|PDF Import
+209|For text-based PDFs, the app finds specification tables and lets you review the extracted data. Scans use local OCR, and recognized fields need proofreading. Text specifications from the projects tested were processed successfully, but results may vary with other PDFs.
+210|Local Database
+211|Projects and requests are stored in SQLite on the user's computer. A new installation starts with an empty database, and updates preserve existing data.
+212|Current Version
+213|Application version 0.2.7. The installer is for Windows x64. Once downloaded, the app can run offline.
+214|App Interface
+215|Screenshots of the current version. Select an image to view it at full size.
+216|Open screenshot: main screen
+217|SpecManager — main screen
+218|Open screenshot: projects
+219|SpecManager — project list
+220|Open screenshot: specification
+221|SpecManager — working specification
+222|Open screenshot: supplier requests
+223|SpecManager — supplier requests
+224|Open screenshot: Excel import
+225|SpecManager — XLSX import preview
+226|← Back to Work
+227|Articles on Websites and Automation — Riool
+228|Practical articles on website structure, launch preparation, and handling inquiries.
+229|Riool — Resources
+230|Articles
+231|Tools
+232|About the Developer
+233|My Cinema
+234|Breadcrumbs
+235|Knowledge Base
+236|Articles on Websites and Automation
+237|Practical guides and checklists for planning a website, launching it, and improving how you handle inquiries.
+238|All Articles
+239|Three articles to get started. New articles will be added to this list.
+240|Website Structure
+241|Landing Page or Multi-Page Website: Which Should You Choose?
+242|Choose a format based on your offers, your customers' needs, and your plans for growth.
+243|October 28, 2026 · 2 min read
+244|Read Article
+245|Launch Preparation
+246|What to Prepare Before Launching a Website
+247|A checklist of materials and decisions that help keep a launch on track.
+248|Inquiries and Automation
+249|How to Keep Website Inquiries from Getting Lost
+250|Follow an inquiry from the form to notification and response, and see what to check at each step.
+251|Back to Resources
+252|Veniamin Semerikov (Riool).
+253|How to Keep Website Inquiries from Getting Lost — Riool
+254|How to check the path of a website inquiry, from the form and submission confirmation to notifications, storage, and a response.
+255|How to Check an Inquiry's Journey from Form to Response
+256|Website Inquiries
+257|Check the entire inquiry flow, including what happens after the form closes.
+258|October 28, 2026
+259|2 min read
+260|Contents
+261|In This Article
+262|The Form
+263|Inquiry Delivery
+264|Responding to the Customer
+265|How to Test the Flow
+266|An inquiry goes through several steps: a visitor fills out the form, the site sends the data, the system notifies the person responsible, and someone replies. A failure at any step can leave an inquiry unanswered.
+267|Keep the Form Short
+268|Ask only for the information needed for an initial response. Explain what happens after submission and provide a clear confirmation, such as a success message with another way to get in touch.
+269|Check Delivery
+270|Make sure the inquiry reaches the chosen destination, whether that is email, a CRM, a spreadsheet, or a booking system. Check the recipient, access permissions, and what happens if delivery temporarily fails. If the channel can go down, have a backup way to notice an inquiry.
+271|Assign an Owner
+272|Decide who is responsible and where to record the inquiry's status. This makes it easier to see what is already being handled and avoid losing it among emails or notifications.
+273|Test the Entire Flow
+274|Open the page on a phone and send a test inquiry.
+275|Check that the visitor sees a confirmation.
+276|Verify that the data reaches the person responsible and displays correctly.
+277|Repeat the test after changing the form or integration.
+278|After launch, repeat this check periodically, especially after changing the email address, integration settings, or domain.
+279|Read Next
+280|All Articles
+281|Landing Page or Multi-Page Website: Which Should You Choose? — Riool
+282|Compare a landing page with a multi-page website based on your offers, visitors' needs, and plans for growth.
+283|How to Choose a Website Format Based on Your Offers, Visitors' Needs, and Growth Plans.
+284|Landing Page or Website
+285|Choose a format based on the questions customers ask and how many different decisions they need to make.
+286|When a Landing Page Is Enough
+287|When You Need Separate Pages
+288|How to Decide
+289|A landing page brings information about one offer together and guides visitors toward a main action: submit an inquiry, book, or get in touch. A multi-page site gives different topics and offers their own pages.
+290|A landing page works well when the business has one main offer, one audience, and a clear next step. It can explain the benefits, show the terms, answer common questions, and include a form.
+291|There is one service or product, or the offers are very similar.
+292|Visitors need to understand the offer quickly and send an inquiry.
+293|There is little content, and separate pages would not make it clearer.
+294|A multi-page structure helps when a company has different services, audiences, or ways for customers to get in touch. Each page can answer its own set of questions and guide visitors toward a suitable next step.
+295|Services differ in price, process, or customer type.
+296|You need a portfolio, detailed case studies, FAQs, or an article library.
+297|Sections will be updated independently.
+298|More pages alone do not make a site easier to use. When pages repeat the same text, visitors have a harder time navigating and the site is harder to maintain.
+299|Write down the main questions customers bring to you.
+300|Group the questions by service and type of inquiry.
+301|If the groups need different detailed answers, give them separate pages.
+302|Define a clear next step for each page.
+303|If you are unsure which sections people need, start small and expand based on actual customer questions.
+304|What to Prepare Before Launching a Website — Riool
+305|A website launch checklist covering goals, copy, materials, inquiry forms, and page checks.
+306|A checklist of materials and decisions to prepare before publishing a website.
+307|You do not need perfect copy to get started. Gather the facts and agree on how the site should work.
+308|Goals and Audience
+309|Materials
+310|What Happens After an Inquiry
+311|Pre-Launch Checks
+312|Website preparation starts with the people who need it, what they should understand, and what they should do next. Rough notes are enough to start; structure and wording can be refined as you go.
+313|Describe the main services or products and who each is for.
+314|Choose the primary action: call, submit a form, book, buy, or send a message.
+315|Collect the questions customers ask before getting in touch.
+316|Prepare existing copy, prices or terms, photos, a logo, and work samples. For case studies, briefly describe the original problem, the work, and the result. Note anything still missing instead of inventing testimonials or numbers.
+317|Before launch, decide who receives inquiries and where they will handle them: email, a CRM, a spreadsheet, or another familiar tool. Confirm which fields the form needs and who replies when the main contact is unavailable.
+318|Walk through the site on a phone and a computer.
+319|Check the phone number, email, links, and all main buttons.
+320|Send a test inquiry and confirm it reaches the right destination.
+321|Check the page after refreshing and reopening it.
+322|This checklist helps uncover both copy errors and problems in the customer's actual journey.
+323|My Cinema — Riool Tools
+324|Riool's personal online cinema: a home movie collection available on any device.
+325|Riool Tools — Home
+326|Tools
+327|Cinema
+328|Watch
+329|Personal Collection
+330|A personal online cinema running on a home server. Movies are stored on my drive and served directly to the browser, with folder navigation, search, and resume playback.
+331|Open Catalog
+332|All Tools
+333|home movie collection
+334|Folders Like on Your Drive
+335|Movies and series are organized in real folders with seasons and collections, plus title search.
+336|Watch on Any Device
+337|All you need is a browser. Start on a computer and resume on your phone.
+338|Private and Cloud-Free
+339|Files are not uploaded to third-party services. Everything runs on the home server under your control.
+340|Veniamin Semerikov (Riool). All rights reserved.
+341|Resources — Articles and Tools | Riool
+342|Practical resources on websites, inquiries, and digital tools. Articles and tools by Veniamin Riool.
+343|Riool — Resources Home
+344|Resources section illustration
+345|Practical resources on websites, inquiries, and digital tools, with concise explanations and examples.
+346|Read Articles
+347|Explore Tools
+348|Articles on Websites and Automation
+349|Learn how to choose a website format, prepare for launch, and organize inquiry handling.
+350|Compare website formats against your offers, customer questions, and how people look for information.
+351|A practical list of materials and decisions to take a site from draft to launch.
+352|Check the inquiry path from the page form through notification, storage, and response.
+353|Tools and Projects
+354|Standalone services you can use directly in your browser.
+355|Personal Online Cinema
+356|A home collection of movies and series with a catalog and playback across devices.
+357|About the Project
+358|PDF and XLSX files become a specification and an XLSX request
+359|SPECIFICATION
+360|Item
+361|Description
+362|Qty.
+363|Controller
+364|Reader
+365|Cable
+366|REQUEST
+367|Import → Review → Request
+368|Windows Desktop App
+369|An app for projects, technical specifications, and supplier requests. Keep equipment and materials in one database and reduce manual spreadsheet work.
+370|Details and Download
+371|About the Cinema
+372|Cinema Access
+373|Cinema Login
+374|The collection requires a username and password. Enter your credentials to continue.
+375|Username
+376|Password
+377|Show password
+378|Sign In to Cinema
+379|Access is restricted by the collection owner. Materials are for private viewing within the family only (Article 1273 of the Civil Code of the Russian Federation). Public display, distribution, and commercial use are prohibited. No ads are shown.
+380|Catalog — Riool Cinema
+381|Riool Cinema's online catalog of a home movie and series collection, with the original folder structure.
+382|Sign Out
+383|Catalog
+384|Home Collection
+385|Online Cinema
+386|Loading catalog…
+387|Search by title…
+388|Search catalog
+389|Clear
+390|Search suggestions
+391|Current path
+392|How to Use the Catalog
+393|First you'll see
+394|folders
+395|(movies, series, seasons). Open one to select a title.
+396|Individual video files outside folders appear below under
+397|“Files”
+398|Can't find a movie? Start typing its title in the
+399|search box
+400|above to see suggestions.
+401|Compatible files play directly; others are
+402|transcoded
+403|on the fly. The first launch may take a few seconds.
+404|Playback
+405|resumes where you left off
+406|. No registration required.
+407|Hide tip
+408|Player
+409|Close player
+410|Loading…
+411|SpecManager for Windows — Download | Riool
+412|Download SpecManager for Windows: a local database for projects and specifications, reviewed XLSX and PDF imports, and supplier requests.
+413|A workspace for project records, technical specifications, and supplier requests for designers, engineers, and installation teams.
+414|Download for Windows x64
+415|Project Page
+416|App version 0.2.7 · Installer 0.2.9 · 212 MB · Data stays in a local SQLite database
+417|Projects and Items
+418|Create project records and manage equipment and materials with names, models, specifications, manufacturers, units, and quantities. Rows are grouped by section, with search and editing available.
+419|Select items and create requests. Export specifications and requests to XLSX. If a project has no costs entered, the app does not fill in invented prices.
+420|XLSX Import
+421|Preview the spreadsheet, map columns, and review the data before adding it to a project.
+422|Text-based PDFs can be uploaded directly. The app looks for the specification table, then lets you review and edit the result. Scans use local OCR, whose accuracy depends on document quality; recognized fields need proofreading. Testing two text-based projects does not guarantee correct recognition of every PDF.
+423|A Clean Start and Data Retention
+424|The first launch creates an empty SQLite database in the user directory. Installing or updating the app does not delete an existing database.
+425|Getting Started
+426|Create a project record.
+427|Enter items manually or import a PDF/XLSX file.
+428|Review the data and correct it if needed.
+429|Create a request or export the table to Excel.
+430|Offline Use:
+431|The installer includes the required components, so the app does not need a constant internet connection after download. The package is for Windows 10/11 x64. The app has no publisher digital signature, so Windows may show its standard installer warning.
+432|App Screenshots
+433|SpecManager — specification
+434|SpecManager — XLSX import
+435|Potential Improvements
+436|Possible directions for development, without a commitment to implement them:
+437|more automated specification checks;
+438|additional import and export formats;
+439|supplier quote comparison and procurement analytics;
+440|new document templates and integrations with external systems;
+441|multi-user collaboration.
+442|Download SpecManager
+443|← Back to Tools
+444|Resources Have Moved — Riool
+445|The Resources Section Has Moved
+446|The new page should open shortly. If it does not, follow this link
+447|Project: SpecManager

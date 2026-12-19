@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://riool-hw.ru/sitemap.xml

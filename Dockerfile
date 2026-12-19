@@ -31,7 +31,7 @@ COPY backend/server.js ./server.js
 COPY backend/jellyfin.js ./jellyfin.js
 
 # --- Статика лендинга ---
-COPY index.html portfolio.html useful.html site.webmanifest /var/www/html/
+COPY index.html index.en.html portfolio.html portfolio.en.html useful.html useful.en.html site.webmanifest site.en.webmanifest sitemap.xml robots.txt /var/www/html/
 COPY css /var/www/html/css
 COPY js /var/www/html/js
 COPY images /var/www/html/images

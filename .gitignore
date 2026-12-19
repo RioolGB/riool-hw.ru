@@ -48,3 +48,14 @@ deploy/certbot/conf/*
 deploy/certbot/www/*
 !deploy/certbot/conf/.gitkeep
 !deploy/certbot/www/.gitkeep
+
+# Separate presentations service and local bilingual testing
+/presentations/
+/tools/presentations/
+/_i18n/integration/
+/_i18n/__pycache__/
+/_i18n/chrome-test-profile/
+/preview-server.cjs
+/EN_COPY_REVIEW.md
+/README_PREVIEW_RU.md
+/IMAGE_ADAPTATION_RU.md

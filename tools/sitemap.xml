@@ -1,10 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://tools.riool-hw.ru/</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://tools.riool-hw.ru/articles/</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://tools.riool-hw.ru/articles/landing-or-multipage/</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://tools.riool-hw.ru/articles/prepare-for-launch/</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://tools.riool-hw.ru/articles/keep-website-leads/</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://tools.riool-hw.ru/cinema.html</loc><lastmod>2026-10-28</lastmod></url>
-  <url><loc>https://tools.riool-hw.ru/specmanager.html</loc><lastmod>2026-11-26</lastmod></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url><loc>https://tools.riool-hw.ru/cinema.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/cinema.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/cinema.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/cinema.en.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/cinema.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/cinema.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/index.en.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/specmanager.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/specmanager.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/specmanager.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/specmanager.en.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/specmanager.html"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/specmanager.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/index.en.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/keep-website-leads/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/keep-website-leads/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/keep-website-leads/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/keep-website-leads/index.en.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/keep-website-leads/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/keep-website-leads/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/landing-or-multipage/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/landing-or-multipage/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/landing-or-multipage/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/landing-or-multipage/index.en.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/landing-or-multipage/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/landing-or-multipage/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/prepare-for-launch/</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/prepare-for-launch/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/prepare-for-launch/index.en.html"/></url>
+  <url><loc>https://tools.riool-hw.ru/articles/prepare-for-launch/index.en.html</loc><xhtml:link rel="alternate" hreflang="ru" href="https://tools.riool-hw.ru/articles/prepare-for-launch/"/><xhtml:link rel="alternate" hreflang="en" href="https://tools.riool-hw.ru/articles/prepare-for-launch/index.en.html"/></url>
 </urlset>

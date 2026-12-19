@@ -12,7 +12,7 @@
   <meta name="keywords" content="разработка сайтов, веб-приложения, мобильные приложения, Windows-программы, чат-боты, автоматизация бизнеса">
   <meta name="author" content="Вениамин Семериков (Riool)">
   <meta name="robots" content="index, follow">
-  <link rel="canonical" href="https://riool-hw.ru/">
+
 
   <!-- ============ Open Graph ============ -->
   <meta property="og:type" content="website">
@@ -43,7 +43,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap">
 
-  <link rel="stylesheet" href="css/styles.css?v=7">
+  <link rel="stylesheet" href="css/styles.css?v=20261220-bilingual">
   <style>.logo__img{display:block;height:44px;width:auto}@media (max-width:860px){.logo__img{height:36px}}</style>
 
   <!-- Если JS отключён — контент должен быть виден сразу -->
@@ -74,6 +74,13 @@
     ]
   }
   </script>
+
+  <link rel="canonical" href="https://riool-hw.ru/">
+  <link rel="alternate" hreflang="ru" href="https://riool-hw.ru/">
+  <link rel="alternate" hreflang="en" href="https://riool-hw.ru/index.en.html">
+  <link rel="alternate" hreflang="x-default" href="https://riool-hw.ru/">
+  <link rel="stylesheet" href="css/language.css?v=20261220-bilingual">
+  <script src="js/language.js?v=20261220-bilingual" data-ru-path="index.html" data-en-path="index.en.html"></script>
 </head>
 
 <body>
@@ -94,7 +101,7 @@
           <li><a class="nav__link" href="#contacts">Контакты</a></li>
         </ul>
         <button class="btn btn--primary btn--sm nav__cta" type="button" data-open-modal>Связаться со мной</button>
-      </nav>
+      </nav><div class="language-switch" role="group" aria-label="Language"><a lang="ru" hreflang="ru" data-language="ru" href="index.html?lang=ru" aria-current="true">RU</a><a lang="en" hreflang="en" data-language="en" href="index.en.html?lang=en">EN</a></div>
 
       <button class="burger" type="button" id="burger" aria-label="Открыть меню" aria-expanded="false" aria-controls="primary-nav">
         <span class="burger__line"></span>
@@ -241,8 +248,8 @@
       <div class="container">
         <header class="section__head">
           <p class="section__eyebrow reveal">Портфолио</p>
-          <h2 class="section__title reveal" id="portfolio-title">Пять проектов, которые решают задачи бизнеса</h2>
-          <p class="section__subtitle reveal">Пять разных задач — пять проектов в деталях.</p>
+          <h2 class="section__title reveal" id="portfolio-title">Шесть проектов, которые решают задачи бизнеса</h2>
+          <p class="section__subtitle reveal">Шесть разных задач — шесть проектов в деталях.</p>
         </header>
 
         <div class="portfolio-carousel" data-portfolio-carousel role="region" aria-roledescription="карусель" aria-label="Избранные проекты">
@@ -278,6 +285,12 @@
               <div class="portfolio-slide__caption"><div class="portfolio-slide__details"><h3>Штукатурка</h3><p>Сайт услуг механизированной штукатурки с заявкой на замер.</p></div><span aria-hidden="true">Смотреть проект <b>↗</b></span></div>
             </a>
           </article>
+          <article class="portfolio-slide" data-project="specmanager">
+            <a class="portfolio-slide__link" href="projects/specmanager.html" aria-label="Открыть проект: СпецМенеджер">
+              <div class="portfolio-slide__poster"><img src="images/portfolio/projects/specmanager/poster.png" alt="Постер программы «СпецМенеджер»" loading="eager" decoding="sync"></div>
+              <div class="portfolio-slide__caption"><div class="portfolio-slide__details"><h3>СпецМенеджер</h3><p>Управление проектными спецификациями и заявками поставщикам в одной локальной базе.</p></div><span aria-hidden="true">Смотреть проект <b>↗</b></span></div>
+            </a>
+          </article>
             </div>
           </div>
           <div class="portfolio-carousel__controls">
@@ -288,8 +301,9 @@
               <button type="button" class="portfolio-carousel__dot" data-carousel-dot="2" aria-label="Проект: Нутрициолог" aria-pressed="false"></button>
               <button type="button" class="portfolio-carousel__dot" data-carousel-dot="3" aria-label="Проект: Привычки" aria-pressed="false"></button>
               <button type="button" class="portfolio-carousel__dot" data-carousel-dot="4" aria-label="Проект: Штукатурка" aria-pressed="false"></button>
+              <button type="button" class="portfolio-carousel__dot" data-carousel-dot="5" aria-label="Проект: СпецМенеджер" aria-pressed="false"></button>
             </div>
-            <span class="portfolio-carousel__count" data-carousel-count aria-live="polite">01 / 05</span>
+            <span class="portfolio-carousel__count" data-carousel-count aria-live="polite">01 / 06</span>
             <button class="portfolio-carousel__arrow" type="button" data-carousel-next aria-label="Следующий проект">→</button>
           </div>
           <p class="portfolio-carousel__hint">Листайте или используйте стрелки</p>
@@ -433,7 +447,7 @@
     </div>
   </div>
 
-  <script src="js/protect.js" defer></script>
-  <script src="js/main.js?v=5" defer></script>
+  <script src="js/protect.js?v=20261220-bilingual" defer></script>
+  <script src="js/main.js?v=20261220-bilingual" defer></script>
 </body>
 </html>
